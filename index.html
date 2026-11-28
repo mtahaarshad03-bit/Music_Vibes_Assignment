@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0b18">
+  <title>Music Vibes — Stream Your Mood</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Music Vibes home">
+      <span class="brand-mark"><i></i><i></i><i></i><i></i><i></i></span>
+      <span>music<span class="brand-accent">vibes</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="nav-link active" href="#home">Discover</a>
+      <a class="nav-link" href="#albums">Albums</a>
+      <a class="nav-link" href="#playlists">Playlists</a>
+      <a class="nav-link" href="#artists">Artists</a>
+    </nav>
+    <label class="search-box">
+      <span class="search-icon">⌕</span>
+      <input id="searchInput" type="search" placeholder="Search music..." aria-label="Search music">
+      <kbd>⌘ K</kbd>
+    </label>
+    <button class="mobile-menu" id="mobileMenu" aria-label="Toggle navigation">☰</button>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> YOUR SOUND. YOUR SPACE.</div>
+        <h1>Feel the<br><span>rhythm.</span></h1>
+        <p class="hero-text">A little music can change everything. Discover your next favorite track and let the sound take over.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#albums">Explore music <span>↗</span></a>
+          <button class="button button-quiet" id="mixButton"><span class="shuffle-symbol">⤨</span> Play a mix</button>
+        </div>
+        <div class="hero-note"><span class="tiny-bars"><i></i><i></i><i></i><i></i><i></i></span> Curated for your mood</div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-ring ring-one"></div>
+        <div class="hero-ring ring-two"></div>
+        <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=1000&q=85" alt="Music studio with instruments" class="hero-image">
+        <div class="hero-image-overlay"></div>
+        <div class="floating-note note-one">♫</div>
+        <div class="floating-note note-two">♪</div>
+        <div class="now-card">
+          <div class="now-card-image" style="background-image:url('https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=200&q=80')"></div>
+          <div><small>ON REPEAT</small><strong>Late Night Flow</strong><span>Chill • 24 tracks</span></div>
+          <span class="card-play" id="heroPlay" aria-label="Play featured track">▶</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" id="albums">
+      <div class="section-heading">
+        <div><span class="section-kicker">YOUR DAILY SOUNDTRACK</span><h2>Featured albums</h2></div>
+        <a href="#albums" class="text-link">View collection <span>↗</span></a>
+      </div>
+      <div class="album-grid" id="albumGrid">
+        <article class="album-card" data-track="0" data-search="midnight city electronic chill">
+          <div class="album-cover">
+            <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=600&q=85" alt="Midnight city lights album cover">
+            <button class="cover-play" aria-label="Play Midnight City">▶</button>
+            <span class="cover-tag">NEW RELEASE</span>
+          </div>
+          <div class="album-info"><div><h3>Midnight City</h3><p>Neon Dreams</p></div><button class="more-button" aria-label="More options">•••</button></div>
+          <div class="album-meta"><span>Electronic</span><span>2026</span></div>
+        </article>
+        <article class="album-card" data-track="1" data-search="soft focus indie acoustic">
+          <div class="album-cover">
+            <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=600&q=85" alt="Concert lights album cover">
+            <button class="cover-play" aria-label="Play Soft Focus">▶</button>
+          </div>
+          <div class="album-info"><div><h3>Soft Focus</h3><p>June & The Waves</p></div><button class="more-button" aria-label="More options">•••</button></div>
+          <div class="album-meta"><span>Indie</span><span>2025</span></div>
+        </article>
+        <article class="album-card" data-track="2" data-search="blue hour soul jazz">
+          <div class="album-cover">
+            <img src="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=600&q=85" alt="Guitar and blue stage lights album cover">
+            <button class="cover-play" aria-label="Play Blue Hour">▶</button>
+            <span class="cover-tag cover-tag-blue">EDITOR'S PICK</span>
+          </div>
+          <div class="album-info"><div><h3>Blue Hour</h3><p>Atlas Avenue</p></div><button class="more-button" aria-label="More options">•••</button></div>
+          <div class="album-meta"><span>Soul / Jazz</span><span>2026</span></div>
+        </article>
+        <article class="album-card" data-track="3" data-search="golden state pop upbeat">
+          <div class="album-cover">
+            <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=600&q=85" alt="Festival crowd and stage album cover">
+            <button class="cover-play" aria-label="Play Golden State">▶</button>
+          </div>
+          <div class="album-info"><div><h3>Golden State</h3><p>Sol Summer</p></div><button class="more-button" aria-label="More options">•••</button></div>
+          <div class="album-meta"><span>Pop</span><span>2025</span></div>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState">No music found. Try another search.</p>
+    </section>
+
+    <section class="section-block playlist-section" id="playlists">
+      <div class="section-heading">
+        <div><span class="section-kicker">MADE FOR THE MOMENT</span><h2>Curated playlists</h2></div>
+        <span class="section-caption">Pick a mood, press play.</span>
+      </div>
+      <div class="playlist-grid">
+        <button class="playlist-tile playlist-purple" data-playlist="0"><span class="playlist-symbol">☾</span><span><strong>After Hours</strong><small>Slow down & unwind</small></span><span class="playlist-arrow">↗</span></button>
+        <button class="playlist-tile playlist-blue" data-playlist="1"><span class="playlist-symbol">✦</span><span><strong>Good Energy</strong><small>Feel-good favorites</small></span><span class="playlist-arrow">↗</span></button>
+        <button class="playlist-tile playlist-orange" data-playlist="2"><span class="playlist-symbol">☀</span><span><strong>Sunday Morning</strong><small>Easy listening</small></span><span class="playlist-arrow">↗</span></button>
+      </div>
+    </section>
+
+    <section class="section-block artists-section" id="artists">
+      <div class="section-heading">
+        <div><span class="section-kicker">FRESH VOICES</span><h2>Artists to know</h2></div>
+        <span class="section-caption">Find your next favorite.</span>
+      </div>
+      <div class="artist-row">
+        <article class="artist-card"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=300&q=85" alt="Artist portrait"><h3>Nova Lane</h3><p>Dream pop • 1.2M monthly listeners</p><button class="follow-button">＋ Follow</button></article>
+        <article class="artist-card"><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=300&q=85" alt="Artist portrait"><h3>Jules Carter</h3><p>Indie soul • 840K monthly listeners</p><button class="follow-button">＋ Follow</button></article>
+        <article class="artist-card"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=85" alt="Artist portrait"><h3>Amara Blue</h3><p>R&B • 2.1M monthly listeners</p><button class="follow-button">＋ Follow</button></article>
+        <article class="artist-card"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=85" alt="Artist portrait"><h3>Leo Rivers</h3><p>Alternative • 560K monthly listeners</p><button class="follow-button">＋ Follow</button></article>
+      </div>
+    </section>
+
+    <section class="api-strip">
+      <div class="api-icon">♫</div>
+      <div><span class="section-kicker">BUILT WITH THE WEB</span><h2>Powered by the HTML5 Audio API</h2><p>Custom controls, live progress, audio events and a responsive experience — all in one music playground.</p></div>
+      <div class="api-badges"><span>HTML5 Audio</span><span>Event Handling</span><span>Responsive UI</span></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="#home"><span class="brand-mark"><i></i><i></i><i></i><i></i><i></i></span><span>music<span class="brand-accent">vibes</span></span></a>
+    <p>Made for the love of music. <span>© 2026 Music Vibes</span></p>
+    <a href="https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement" target="_blank" rel="noopener">Audio API resource ↗</a>
+  </footer>
+
+  <div class="player" id="playerBar">
+    <div class="player-track">
+      <div class="player-cover" id="playerCover"></div>
+      <div class="player-track-text"><strong id="currentTitle">Midnight City</strong><span id="currentArtist">Neon Dreams</span></div>
+      <button class="player-like" id="likeButton" aria-label="Like current track">♡</button>
+    </div>
+    <div class="player-center">
+      <div class="player-controls">
+        <button class="control-button" id="shuffleButton" aria-label="Shuffle">⤨</button>
+        <button class="control-button" id="prevButton" aria-label="Previous track">|◀</button>
+        <button class="main-play" id="playButton" aria-label="Play">▶</button>
+        <button class="control-button" id="nextButton" aria-label="Next track">▶|</button>
+        <button class="control-button" id="repeatButton" aria-label="Repeat">↻</button>
+      </div>
+      <div class="progress-row"><span id="currentTime">0:00</span><div class="progress-track" id="seekTrack"><div class="progress-fill" id="seekFill"></div><input id="seekSlider" type="range" min="0" max="100" value="0" aria-label="Seek audio"></div><span id="duration">0:00</span></div>
+      <div class="waveform" id="waveform" aria-hidden="true"></div>
+    </div>
+    <div class="player-volume"><span>♫</span><input id="volumeSlider" type="range" min="0" max="1" step="0.01" value="0.75" aria-label="Volume"><span>🔊</span></div>
+  </div>
+
+  <audio id="audio" preload="metadata"></audio>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
